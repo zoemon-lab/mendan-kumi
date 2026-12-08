@@ -1,0 +1,27 @@
+{
+  "name": "メンダンクミ｜面談の時間を自動で組む",
+  "short_name": "メンダンクミ",
+  "description": "面談の時間枠と各家庭の都合・第1希望・きょうだいの面談時間から、なるべく希望どおりに自動で割り当て。一覧表と各家庭へのお知らせを印刷。データは端末の中だけ。",
+  "id": "/mendan-kumi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#8e5bd6",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
